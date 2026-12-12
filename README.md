@@ -1,13 +1,13 @@
 # Class X Map Work — Political Map of India
 
-Interactive Social Science map practice sheet with **state/UT borders** and PoK (via J&K / Ladakh).
+Interactive Social Science map practice with **state/UT borders**.
 
-## Live site
+## Live site (public)
 
-After GitHub Pages is enabled, open:
+**https://aparnaprabhudo.github.io/ss-map-work-practice/**
 
-`https://<your-username>.github.io/ss-map-work-practice/`
+Anyone with the link can open it. No login required.
 
-## Local preview
+## Repo
 
-Open `index.html` in a browser.
+https://github.com/aparnaprabhudo/ss-map-work-practice
