@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Class X Map Work — Political Map of India (states + PoK)</title>
-<meta name="description" content="Interactive Class X Social Science map practice with state borders and PoK."/>
+<title>Class X Map Work — Political Map of India</title>
+<meta name="description" content="Interactive Class X Social Science map practice with state borders."/>
 <style>
   :root {
     --bg: #f6f4ef; --panel: #fff; --ink: #1c1917; --muted: #57534e;
@@ -47,17 +47,17 @@
 <body>
   <header>
     <h1>Class X Map Work — Political Map of India</h1>
-    <p>Interactive practice map with <strong>state/UT borders</strong> (includes PoK via J&amp;K / Ladakh). Click a number or index row to highlight. Filter by category.</p>
+    <p>Interactive practice map with <strong>state/UT borders</strong>. Click a number or index row to highlight. Filter by category.</p>
   </header>
   <div class="filters" id="filters"></div>
   <div class="layout">
     <section class="card">
       <div class="card-h">
-        <span>Political map (states + PoK)</span>
+        <span>Political map of India (with states)</span>
         <span class="badge" id="shown">0 shown</span>
       </div>
       <div class="map-wrap">
-        <svg id="map" viewBox="0 0 560 570" role="img" aria-label="Political map of India with state borders and PoK"></svg>
+        <svg id="map" viewBox="0 0 560 570" role="img" aria-label="Political map of India with state borders"></svg>
       </div>
       <div class="detail" id="detail">Click a numbered marker or an index row to highlight it.</div>
     </section>
@@ -68,7 +68,7 @@
     </section>
   </div>
   <footer>
-    State borders: BharatMaps india-states (J&amp;K / Ladakh for official-style representation including PoK).
+    State borders: BharatMaps india-states.
     Markers by lat/lon for revision — practise finally on your CBSE blank outline map.
     Compiled from Preboard &amp; Sahodaya Social Science papers.
   </footer>
@@ -135,7 +135,7 @@ function renderMap() {
     marks += `<text x="${x}" y="${y + 3.5}" text-anchor="middle" font-size="${isFocus ? 9 : 8}" font-weight="700" fill="${isFocus ? "#fff" : "#1c1917}" pointer-events="none">${p.id}</text></g>`;
   });
   mapEl.innerHTML = states +
-    `<text x="300" y="28" fill="#78716c" font-size="10">PoK / claimed J&amp;K included · grey lines = state borders</text>` +
+    `<text x="300" y="28" fill="#78716c" font-size="10">Grey lines = state / UT borders</text>` +
     marks;
   mapEl.querySelectorAll("g[data-id]").forEach(g => {
     const id = Number(g.getAttribute("data-id"));
